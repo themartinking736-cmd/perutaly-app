@@ -1,0 +1,19 @@
+{
+  "name": "Perutaly · Carta Dulce 3D",
+  "short_name": "Perutaly 3D",
+  "description": "Carta interactiva 3D de postres artesanales de Perutaly Curicó",
+  "start_url": "/perutaly-app/index.html",
+  "scope": "/perutaly-app/",
+  "display": "standalone",
+  "background_color": "#0F0D0B",
+  "theme_color": "#0F0D0B",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
